@@ -56,7 +56,9 @@
   },
   "peerDependencies": {
     "@stylexjs/stylex": "^0.19.1",
-    "@stylexjs/unplugin": "^0.19.1"
+    "@stylexjs/unplugin": "^0.19.1",
+    "ripple": "workspace:^",
+    "vite": "^8.0.0"
   },
   "peerDependenciesMeta": {
     "@stylexjs/stylex": {
